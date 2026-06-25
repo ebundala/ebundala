@@ -31,53 +31,53 @@ I build mobile, web, and backend systems — from offline-first Flutter apps for
 
 ---
 
-#### [Budgetly](https://github.com/ebundala/budgetly) — Blockchain Budgeting App
+#### [Budgetly](https://github.com/ebundala/Budgetly) — Blockchain Budgeting App
 > A budgeting and expenditure management Android app backed by the EVM Binance Smart Chain (BSC). Users manage personal budgets with on-chain transaction records for transparency and immutability.
 
 `Flutter` `Dart` `Solidity` `BSC/EVM` `Android`
 
 ---
 
-#### [IniSwap](https://github.com/ebundala/iniswap) — DeFi AMM Exchange
+#### IniSwap — DeFi AMM Exchange
 > A decentralized automated market maker exchange built on Uniswap v1 principles, deployed on the Binance Smart Chain. Features a native BEP20 token, liquidity pool farming, and a full swap interface.
 
 `Solidity` `EVM` `BSC` `TypeScript` `React.js` `Web3.js`
 
 ---
 
-#### [AgriPesa](https://github.com/ebundala/agripesa) — Agricultural Marketplace with Blockchain Traceability
+#### AgriPesa — Agricultural Marketplace with Blockchain Traceability
 > A mobile and web marketplace for agricultural goods where every transaction is traceable on-chain. Integrates mobile money payment gateways and IoT sensor data to verify produce origin and condition.
 
 `Flutter` `React.js` `TypeScript` `Node.js` `PostgreSQL` `Firebase` `Solidity/EVM` `Docker`
 
 ---
 
-#### [NFT Marketplace](https://github.com/ebundala/nft-marketplace) — App & Landing Page
+#### NFT Marketplace — App & Landing Page
 > An NFT marketplace demo app and its marketing landing page. Showcases token listings, wallet connection, and purchase flows on EVM-compatible chains.
 
 `React Native` `TypeScript` `Solidity` `EVM`
 
 ---
 
-### 🏢 Utility Billing SaaS (BaneraSoft)
+### 🏢 Utility Billing SaaS (BaneraSoft / MuniBillingLLC)
 
 ---
 
-#### [MuniServicePro](https://github.com/ebundala/muni-service-pro) — Field Technician Service Request App
+#### [MuniServicePro](https://github.com/MuniBillingLLC/msp-api) — Field Technician Service Request App
 > An offline-first Android/iOS app for utility company field technicians to receive, attend to, and sync service request progress back to the central billing SaaS platform.
 
 `Flutter` `React Native` `.NET/C#` `MySQL` `Azure` `Docker` `ArgoCD`
 
 ---
 
-#### [MuniReadPro](https://github.com/ebundala/muni-read-pro) — Meter Reading App
+#### [MuniReadPro](https://github.com/MuniBillingLLC/muni-readpro-api) — Meter Reading App
 > An offline-first Android/iOS app for field technicians to record utility meter readings in the field and sync them back to the central billing SaaS — reliable even without network connectivity.
 
 `Flutter` `React Native` `.NET/C#` `MySQL` `Azure` `Docker`
 
 ---
 
-#### [MySmartPortal](https://github.com/ebundala/my-smart-portal) — Customer Self-Service Portal
+#### [MySmartPortal](https://github.com/MuniBillingLLC/customer-portal) — Customer Self-Service Portal
 > A customer-facing Android/iOS app for a utility company, allowing users to view their consumption, settle bills, download statements, and raise queries — linked directly to the core billing SaaS.
 
 `Flutter` `React Native` `.NET/C#` `MySQL` `Azure` `Docker`
@@ -88,21 +88,21 @@ I build mobile, web, and backend systems — from offline-first Flutter apps for
 
 ---
 
-#### [SmixApp](https://github.com/ebundala/smix-app) — Multimedia Streaming Platform
+#### [SmixApp](https://github.com/ebundala/smixapp) — Multimedia Streaming Platform
 > A mobile app and web control panel for streaming audio, video, PDF, and ePub content. Supports both direct-to-consumer sales and subscription models, with integrated payment gateways for content owners to monetise directly to their audience.
 
 `Flutter` `Dart` `TypeScript` `PHP` `MySQL` `Docker` `Firebase` `Linode`
 
 ---
 
-#### [SimuliziMix](https://github.com/ebundala/simulizimix) — Streaming App & Marketplace
+#### SimuliziMix — Streaming App & Marketplace
 > The flagship SimuliziMix Entertainment streaming platform — audio, video, documents, and more — with subscription and pay-per-content models. Includes a web control panel for content management.
 
 `Flutter` `Dart` `TypeScript` `PHP` `MySQL` `Docker` `Firebase` `Linode` `M-Pesa` `PesaPal`
 
 ---
 
-#### [SmixChat](https://github.com/ebundala/smix-chat) — Social Network for SimuliziMix Fans
+#### SmixChat — Social Network for SimuliziMix Fans
 > A social media mobile app and web control panel connecting fans across the SimuliziMix product ecosystem — integrating with SmixApp and SimuliziMix to build a fan community around content creators.
 
 `Flutter` `Dart` `TypeScript` `Firebase` `Node.js` `Docker`
@@ -113,21 +113,21 @@ I build mobile, web, and backend systems — from offline-first Flutter apps for
 
 ---
 
-#### [Fall Army Worm Identification](https://github.com/ebundala/faw-identification) — Crop Disease Mobile App
+#### Fall Army Worm Identification — Crop Disease Mobile App
 > An offline-first mobile app built for rural Tanzanian farmers to identify Fall Armyworm (FAW) infestations and the damage stages on maize crops. Provides curated expert guidance from Sokoine University of Agriculture's plant protection unit — works without internet connectivity.
 
 `Flutter` `TypeScript` `Node.js` `NestJS` `GraphQL` `PostgreSQL` `Firebase` `Docker` `GCP` `Linode`
 
 ---
 
-#### [NunuaArdhi](https://github.com/ebundala/nunua-ardhi) — Land Marketplace
+#### NunuaArdhi — Land Marketplace
 > A mobile app connecting land sellers and buyers across Tanzania, with curated plot listings organised by region, district, and ward to make rural and urban land discovery accessible on mobile.
 
 `Flutter` `Dart` `Node.js` `PostgreSQL` `Firebase`
 
 ---
 
-#### [MediaLook](https://github.com/ebundala/medialook) — Social News Reader
+#### MediaLook — Social News Reader
 > A mobile news aggregator that categorises and geotags news stories by location, with social features that let users react, comment, and interact with each other around current events.
 
 `Flutter` `Dart` `TypeScript` `Node.js` `PostgreSQL` `Firebase`
@@ -138,7 +138,7 @@ I build mobile, web, and backend systems — from offline-first Flutter apps for
 
 ---
 
-#### [OKR Tracker](https://github.com/ebundala/okr-tracker) — Objectives & Key Results App
+#### OKR Tracker — Objectives & Key Results App
 > A cross-platform mobile app for tracking clinical trial Objectives and Key Results (OKRs) based on scheduled patient visits. Designed for clinical research teams to monitor progress across multiple trial objectives.
 
 `Flutter` `Dart` `TypeScript` `Node.js` `PostgreSQL`
